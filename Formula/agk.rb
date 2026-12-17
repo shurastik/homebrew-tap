@@ -2,8 +2,8 @@
 class Agk < Formula
   desc "Applier and reviewer companions for coding agents in the agterm terminal"
   homepage "https://github.com/shurastik/agterm-kit"
-  url "https://github.com/shurastik/agterm-kit/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "73b924f8a9d5d1222814d508b2e97dfde6bb23dbe1e27c3588c9501c49a3eb71"
+  url "https://github.com/shurastik/agterm-kit/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "986a0e607a5cfa43361f94e7adf8a26cdb54b5ccbd4f08833fd5690fb3e63cbc"
   license "MIT"
 
   depends_on "go" => :build
