@@ -2,8 +2,8 @@
 class Agk < Formula
   desc "Applier and reviewer companions for coding agents in the agterm terminal"
   homepage "https://github.com/shurastik/agterm-kit"
-  url "https://github.com/shurastik/agterm-kit/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "52c13db6bdb201cbc6ae4a559bbdec752a900c61e1bb1dc90e74399692350a96"
+  url "https://github.com/shurastik/agterm-kit/archive/refs/tags/v0.18.0.tar.gz"
+  sha256 "868c810582c35a03e0469602dbb3c06e1b1a0a0f78aa89737fff1f458af95ab9"
   license "MIT"
 
   depends_on "go" => :build
@@ -17,7 +17,7 @@ class Agk < Formula
 
   def caveats
     <<~EOS
-      Link the agent skills for Claude Code and Codex and add .agk/ to the global git ignore:
+      Link the agent skills for Claude Code, Codex and pi and add .agk/ to the global git ignore:
         agk setup
       Run it again after every `brew upgrade agk`.
     EOS
